@@ -1,0 +1,153 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 32px 16px;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+  background: linear-gradient(135deg, #e94560, #0f3460);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.scoreboard {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.scoreCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 24px;
+  border-radius: 12px;
+  background: #16213e;
+  min-width: 80px;
+  font-size: 0.85rem;
+  color: #aaa;
+  gap: 4px;
+}
+
+.scoreCard strong {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #fff;
+}
+
+.scoreCard.x span {
+  color: #e94560;
+}
+
+.scoreCard.x strong {
+  color: #e94560;
+}
+
+.scoreCard.o span {
+  color: #0f9b8e;
+}
+
+.scoreCard.o strong {
+  color: #0f9b8e;
+}
+
+.status {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #ccc;
+  min-height: 32px;
+  transition: color 0.3s;
+}
+
+.status.winner {
+  color: #f5a623;
+  font-size: 1.4rem;
+  animation: pulse 0.6s ease-in-out infinite alternate;
+}
+
+.status.draw {
+  color: #888;
+}
+
+@keyframes pulse {
+  from { opacity: 0.8; transform: scale(1); }
+  to   { opacity: 1;   transform: scale(1.05); }
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  font-size: 2.8rem;
+  font-weight: 900;
+  border: none;
+  border-radius: 16px;
+  background: #16213e;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.1s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.square:hover:not(:disabled) {
+  background: #0f3460;
+  transform: scale(1.05);
+}
+
+.square.x {
+  color: #e94560;
+}
+
+.square.o {
+  color: #0f9b8e;
+}
+
+.square.highlight {
+  background: #0f3460;
+  box-shadow: 0 0 18px rgba(249, 166, 35, 0.6);
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  background: #e94560;
+  color: #fff;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn:hover {
+  background: #c73652;
+  transform: scale(1.03);
+}
+
+.btnSecondary {
+  background: #16213e;
+  color: #aaa;
+}
+
+.btnSecondary:hover {
+  background: #0f3460;
+  color: #fff;
+}
