@@ -10,7 +10,7 @@
   font-size: 2.5rem;
   font-weight: 800;
   letter-spacing: -1px;
-  background: linear-gradient(135deg, #e94560, #0f3460);
+  background: linear-gradient(135deg, #ffb3c6, #0f3460);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -42,19 +42,19 @@
 }
 
 .scoreCard.x span {
-  color: #e94560;
+  color: #ffb3c6;
 }
 
 .scoreCard.x strong {
-  color: #e94560;
+  color: #ffb3c6;
 }
 
 .scoreCard.o span {
-  color: #0f9b8e;
+  color: #87ceeb;
 }
 
 .scoreCard.o strong {
-  color: #0f9b8e;
+  color: #87ceeb;
 }
 
 .status {
@@ -108,11 +108,11 @@
 }
 
 .square.x {
-  color: #e94560;
+  color: #ffb3c6;
 }
 
 .square.o {
-  color: #0f9b8e;
+  color: #87ceeb;
 }
 
 .square.highlight {
@@ -132,13 +132,13 @@
   font-size: 1rem;
   font-weight: 700;
   cursor: pointer;
-  background: #e94560;
+  background: #ffb3c6;
   color: #fff;
   transition: background 0.2s, transform 0.1s;
 }
 
 .btn:hover {
-  background: #c73652;
+  background: #ff85a1;
   transform: scale(1.03);
 }
 
